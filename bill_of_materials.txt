@@ -1,0 +1,32 @@
+Title:
+Robo Soccer Bot Using FlySky FS-i6 and BTS7960 (No Brushed ESC) | Arduino/ESP32 DIY Guide
+
+Description:
+Ready to kick off your robotics journey? In this project, I built a high-performance Robo Soccer Bot using the FlySky FS-i6 transmitter and BTS7960 motor drivers, without using a brushed ESC.
+
+This tutorial covers the complete process, from chassis setup and wiring to control logic and programming. The bot is designed for beginners and hobbyists who want responsive wireless control, strong motor performance, and a practical competition-ready build.
+
+Key Features:
+1. No brushed ESC required
+2. FlySky FS-i6 based wireless control
+3. Precise and powerful drive with BTS7960 motor driver
+4. Suitable for beginner and intermediate robot makers
+5. Supports soccer bot and racing bot style applications
+
+Bill of Materials (BOM) (1 USD = 109.73 TK):
+1. 555 37GB Motors (1100 TK x 4) = 4400 TK ~= $40.11
+2. Wheels + L-Mount + Hex Coupler = 2000 TK ~= $18.23
+3. BTS7960 (500 TK x 2) = 1000 TK ~= $9.11
+4. Servo Motor (150 TK x 2) = 300 TK ~= $2.73
+5. Buck Converter (100 TK x 1) = 100 TK ~= $0.91
+6. FlySky FS-i6 Tx/Rx = 6000 TK ~= $54.68
+7. Chassis = 2000 TK ~= $18.23
+
+Total:
+15800 TK ~= $143.99
+
+Note:
+The corrected total from the listed items is about 15800 TK.
+
+Suggested Tags:
+#RoboSoccerBot #FlySkyFSi6 #BTS7960 #ArduinoRobot #ESP32Robot #DIYRobot #SoccerBot #RobotCompetition #WirelessRobot #BattleBot
